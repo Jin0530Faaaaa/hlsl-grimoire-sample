@@ -169,7 +169,7 @@ float CalcDiffuseFromFresnel(float3 N, float3 L, float3 V)
     float dotLH = saturate(dot(L, H));
 
     // 光源に向かうベクトルとハーフベクトル、光が平行に入射したときの拡散反射量を求める
-    float Fd90 = energyBais + 2.0 * dotLH * dotLH * roughness;
+    float Fd90 = energyBias + 2.0 * dotLH * dotLH * roughness;
 
     // 法線と光源に向かうベクトルwを利用して拡散反射率を求める
     float dotNL = saturate(dot(N, L));
